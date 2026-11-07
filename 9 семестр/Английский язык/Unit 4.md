@@ -255,6 +255,7 @@ The National Health Service in the UK was hit too, resulting in weeks of chaos a
 ## **III. GRAMMAR IN CONTEXT (Грамматика в контексте)**
 
 ### **1. Complete the text with appropriate pronouns.**
+
 *(Заполните текст подходящими местоимениями.)*
 
 **Inventions**
@@ -275,6 +276,7 @@ Ask (13) **yourself** what life would be like if the World Wide Web wasn’t fre
 ---
 
 ### **2. Ask questions to the text and let your fellow students answer them.**
+
 *(Задайте вопросы к тексту и позвольте вашим однокурсникам ответить на них.)*
 
 *Примерные вопросы, которые можно задать:*
@@ -287,6 +289,7 @@ Ask (13) **yourself** what life would be like if the World Wide Web wasn’t fre
 ---
 
 ### **3. Complete the sentences using Future Simple or Present Continuous for the Future/to be going to**
+
 *(Дополните предложения, используя Future Simple (будущее простое) или Present Continuous для будущего/оборот to be going to)*
 
 1. We (develop) **are going to develop / will develop** new software next week.
@@ -305,6 +308,7 @@ Ask (13) **yourself** what life would be like if the World Wide Web wasn’t fre
 ---
 
 ### **4. Make the sentences negative and interrogative. Explain the using of the Tenses in the sentences.**
+
 *(Сделайте предложения отрицательными и вопросительными. Объясните использование времен в предложениях.)*
 
 1. We will develop a new software application next month.
@@ -386,3 +390,31 @@ Ransomware is a dangerous type of malware that works as a criminal business mode
 4. Have you ever heard of a famous ransomware attack in the news?
    *(Слышали ли вы когда-нибудь об известной атаке программы-вымогателя в новостях?)*
    **Suggested answer:** Yes, the WannaCry attack mentioned in the text is a very famous example that affected hospitals and big companies globally. *(Да, атака WannaCry, упомянутая в тексте, является очень известным примером, который затронул больницы и крупные компании по всему миру.)*
+
+
+## **VIII. WRITING**
+
+### **Write a short paragraph about the invention you consider the most important in the history of humankind.**
+
+Напишите короткий абзац об изобретении, которое вы считаете самым важным в истории человечества.
+
+**English:**
+
+In my opinion, the most important invention in the history of humankind is the transistor. Invented in 1947 by John Bardeen, Walter Brattain, and William Shockley at Bell Labs, this tiny device replaced bulky vacuum tubes and became the foundation of all modern electronics. Without the transistor, there would be no digital age as we know it. What makes it truly remarkable is its scale: billions of transistors now fit on a single chip smaller than a fingernail, yet they power everything from medical equipment to space satellites.
+
+**Русский:**
+
+На мой взгляд, самое важное изобретение в истории человечества — это транзистор. Изобретённый в 1947 году Джоном Бардином, Уолтером Браттейном и Уильямом Шокли в лабораториях Bell Labs, этот крошечный прибор заменил громоздкие электронные лампы и стал основой всей современной электроники. Без транзистора не было бы цифровой эпохи в том виде, в каком мы её знаем. Поистине удивительна его масштабность: миллиарды транзисторов теперь помещаются на одном чипе размером меньше ногтя, и при этом они обеспечивают работу всего — от медицинского оборудования до космических спутников.
+
+
+### **Ransomware attacks are becoming more common. What do you think is the reason for this?**
+
+Атаки программ-вымогателей становятся всё более распространёнными. Как вы думаете, в чём причина этого?
+
+**English:**
+
+I think ransomware attacks are becoming more common for two main reasons. First, users are often inattentive and click on phishing links or suspicious websites, which lets attackers get into their systems. Second, technology is developing so fast that companies and individuals simply don't have time to prepare for new types of attacks — and the number of these attacks keeps growing every year.
+
+**Русский:**
+
+Я думаю, что атаки программ-вымогателей становятся всё более распространёнными по двум основным причинам. Во-первых, пользователи часто бывают невнимательными и нажимают на фишинговые ссылки или подозрительные сайты, что позволяет злоумышленникам проникнуть в их системы. Во-вторых, технологии развиваются так быстро, что компании и люди просто не успевают подготовиться к новым видам атак — а их количество с каждым годом всё растёт.
