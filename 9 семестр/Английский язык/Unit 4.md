@@ -1,5 +1,3 @@
-Вот перевод текста с изображений. Перевод добавлен после каждого абзаца оригинала.
-
 # **UNIT 4**
 
 *Ransomware is a criminal business model that can be very profitable and relatively low risk.*
@@ -391,7 +389,6 @@ Ransomware is a dangerous type of malware that works as a criminal business mode
    *(Слышали ли вы когда-нибудь об известной атаке программы-вымогателя в новостях?)*
    **Suggested answer:** Yes, the WannaCry attack mentioned in the text is a very famous example that affected hospitals and big companies globally. *(Да, атака WannaCry, упомянутая в тексте, является очень известным примером, который затронул больницы и крупные компании по всему миру.)*
 
-
 ## **VIII. WRITING**
 
 ### **Write a short paragraph about the invention you consider the most important in the history of humankind.**
@@ -405,7 +402,6 @@ In my opinion, the most important invention in the history of humankind is the t
 **Русский:**
 
 На мой взгляд, самое важное изобретение в истории человечества — это транзистор. Изобретённый в 1947 году Джоном Бардином, Уолтером Браттейном и Уильямом Шокли в лабораториях Bell Labs, этот крошечный прибор заменил громоздкие электронные лампы и стал основой всей современной электроники. Без транзистора не было бы цифровой эпохи в том виде, в каком мы её знаем. Поистине удивительна его масштабность: миллиарды транзисторов теперь помещаются на одном чипе размером меньше ногтя, и при этом они обеспечивают работу всего — от медицинского оборудования до космических спутников.
-
 
 ### **Ransomware attacks are becoming more common. What do you think is the reason for this?**
 
