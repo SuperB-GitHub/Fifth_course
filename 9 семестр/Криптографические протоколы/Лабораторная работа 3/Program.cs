@@ -17,7 +17,6 @@ internal static class Program
             Console.WriteLine("1. Автозаполнение и решение по номеру варианта (1..8, Шамир и Блэкли)");
             Console.WriteLine("2. Ручной ввод долей по схеме Шамира (пары {x; y})");
             Console.WriteLine("3. Ручной ввод долей по схеме Блэкли (четвёрки {a1, a2, a3, y})");
-            Console.WriteLine("4. Демонстрация разделения и восстановления своего слова");
             Console.WriteLine("0. Выход");
             Console.Write("Выберите пункт: ");
 

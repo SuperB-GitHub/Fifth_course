@@ -40,10 +40,9 @@ namespace Лабораторная_работа_2
         private static BigInteger GenerateRandomOddWithMsbSet(int bits)
         {
             int byteCount = (bits + 7) / 8;
-            byte[] bytes = new byte[byteCount + 1]; // +1 байт со знаком 0, чтобы BigInteger всегда был положительным
+            byte[] bytes = new byte[byteCount + 1];
             RandomNumberGenerator.Fill(bytes.AsSpan(0, byteCount));
 
-            // Очищаем лишние биты в старшем значимом байте
             int excessBits = byteCount * 8 - bits;
             if (excessBits > 0)
             {
@@ -51,11 +50,9 @@ namespace Лабораторная_работа_2
                 bytes[byteCount - 1] &= (byte)mask;
             }
 
-            // Устанавливаем старший бит (гарантия длины ровно bits бит)
             int msbIndexInByte = (bits - 1) % 8;
             bytes[byteCount - 1] |= (byte)(1 << msbIndexInByte);
 
-            // Устанавливаем младший бит (гарантия нечётности)
             bytes[0] |= 1;
 
             bytes[byteCount] = 0;
@@ -95,7 +92,6 @@ namespace Лабораторная_работа_2
                     return false;
             }
 
-            // Разложение n - 1 = 2^b * m
             BigInteger d = n - 1;
             int b = 0;
             while (d.IsEven)
@@ -216,11 +212,9 @@ namespace Лабораторная_работа_2
             if (n == 2 || n == 4)
                 return true;
 
-            // Проверяем n = p^k (p нечётное простое)
             if (IsPrimePower(n, out BigInteger basePrime, out int exponent) && basePrime > 2 && exponent >= 1)
                 return true;
 
-            // Проверяем n = 2 * p^k (p нечётное простое)
             if (n.IsEven)
             {
                 BigInteger half = n >> 1;
